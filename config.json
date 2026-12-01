@@ -4,10 +4,17 @@
     "maxSize": null,
     "minPrice": null,
     "maxPrice": 12000,
-    "cities": [],
+    "cities": [
+      "קרית מלאכי",
+      "אביגדור",
+      "כפר ורבורג",
+      "תימורים",
+      "ערוגות",
+      "כפר אחים",
+      "באר טוביה"
+    ],
     "regions": [
-      "מרכז והשרון",
-      "תל אביב והסביבה"
+      "דרום"
     ],
     "advertiser": "any",
     "propertyTypes": [
@@ -28,7 +35,7 @@
     ],
     "requireKeywords": [],
     "includeUnknownPrice": true,
-    "includeUnknownSize": false,
+    "includeUnknownSize": true,
     "includeNeighborRegions": true,
     "sizeTolerancePct": 15,
     "priceTolerancePct": 15,
@@ -39,8 +46,7 @@
       "id": "yad2",
       "enabled": true,
       "urls": [
-        "https://www.yad2.co.il/realestate/commercial/center-and-sharon",
-        "https://www.yad2.co.il/realestate/commercial/tel-aviv-area"
+        "https://www.yad2.co.il/realestate/commercial/south"
       ],
       "maxPages": 3
     },
@@ -73,5 +79,6 @@
       "urls": [],
       "maxPages": 1
     }
-  ]
+  ],
+  "savedAt": "2026-12-01T15:01:31.067Z"
 }
