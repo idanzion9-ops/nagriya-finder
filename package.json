@@ -1,0 +1,14 @@
+{
+  "name": "nagriya-finder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "מנוע חיפוש חללים להשכרה לנגריה",
+  "scripts": {
+    "scrape": "node scraper/index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "web-push": "^3.6.7"
+  }
+}

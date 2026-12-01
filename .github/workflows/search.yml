@@ -1,0 +1,57 @@
+name: חיפוש מודעות
+
+on:
+  schedule:
+    # פעמיים ביום (UTC) ≈ 06:23 ו-18:23 שעון ישראל בחורף
+    - cron: '23 4,16 * * *'
+  workflow_dispatch:
+    inputs:
+      test_push:
+        description: 'שלח רק התראת בדיקה'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ['config.json', 'push/subscriptions.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: התקנת תלויות
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: הרצת הסורק
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          ONLY_TEST: ${{ inputs.test_push || (github.event_name == 'push' && contains(github.event.head_commit.message, 'הרשמה להתראות')) }}
+        run: |
+          if [ "$ONLY_TEST" = "true" ]; then node scraper/test-push.js; else node scraper/index.js; fi
+
+      - name: שמירת התוצאות
+        run: |
+          git config user.name "nagriya-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ push/
+          if git diff --cached --quiet; then echo "אין שינויים"; exit 0; fi
+          git commit -m "עדכון מודעות $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

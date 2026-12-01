@@ -1,0 +1,77 @@
+{
+  "criteria": {
+    "minSize": 80,
+    "maxSize": null,
+    "minPrice": null,
+    "maxPrice": 12000,
+    "cities": [],
+    "regions": [
+      "מרכז והשרון",
+      "תל אביב והסביבה"
+    ],
+    "advertiser": "any",
+    "propertyTypes": [
+      "מחסן",
+      "מבנה תעשיה",
+      "בית מלאכה",
+      "אולם",
+      "חנות",
+      "שטח מסחרי",
+      "כללי"
+    ],
+    "excludeKeywords": [
+      "קליניקה",
+      "חדר טיפולים",
+      "שיתופי",
+      "חלל עבודה משותף",
+      "מרתף"
+    ],
+    "requireKeywords": [],
+    "includeUnknownPrice": true,
+    "includeUnknownSize": false,
+    "includeNeighborRegions": true,
+    "sizeTolerancePct": 15,
+    "priceTolerancePct": 15,
+    "minCarpentryScore": 0
+  },
+  "sources": [
+    {
+      "id": "yad2",
+      "enabled": true,
+      "urls": [
+        "https://www.yad2.co.il/realestate/commercial/center-and-sharon",
+        "https://www.yad2.co.il/realestate/commercial/tel-aviv-area"
+      ],
+      "maxPages": 3
+    },
+    {
+      "id": "madlan",
+      "enabled": true,
+      "urls": [
+        "https://www.madlan.co.il/commercial/storerooms-for-rent/ישראל"
+      ],
+      "maxPages": 1
+    },
+    {
+      "id": "komo",
+      "enabled": true,
+      "urls": [
+        "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22",
+        "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=28"
+      ],
+      "maxPages": 1
+    },
+    {
+      "id": "winwin",
+      "enabled": false,
+      "urls": [],
+      "maxPages": 1
+    },
+    {
+      "id": "homeless",
+      "enabled": false,
+      "urls": [],
+      "maxPages": 1
+    }
+  ]
+}
