@@ -1,25 +1,19 @@
 {
-  "lastRun": "2026-12-01T14:21:27.478Z",
+  "lastRun": "2026-12-01T15:02:11.428Z",
   "sources": {
     "yad2": {
       "name": "יד2",
       "enabled": true,
-      "count": 260,
+      "count": 219,
       "urls": [
         {
-          "url": "https://www.yad2.co.il/realestate/commercial/center-and-sharon",
-          "count": 260,
+          "url": "https://www.yad2.co.il/realestate/commercial/south",
+          "count": 219,
           "error": null,
           "blocked": false
         },
         {
-          "url": "https://www.yad2.co.il/realestate/commercial/center-and-sharon?page=2",
-          "count": 0,
-          "error": "האתר חסם את הסורק (בדיקת רובוט)",
-          "blocked": true
-        },
-        {
-          "url": "https://www.yad2.co.il/realestate/commercial/tel-aviv-area",
+          "url": "https://www.yad2.co.il/realestate/commercial/south?page=2",
           "count": 0,
           "error": "האתר חסם את הסורק (בדיקת רובוט)",
           "blocked": true
@@ -43,7 +37,7 @@
       ],
       "blocked": false,
       "error": "HTTP 403",
-      "zeroStreak": 1
+      "zeroStreak": 2
     },
     "komo": {
       "name": "קומו",
@@ -80,8 +74,8 @@
       "note": "אין כתובות חיפוש"
     }
   },
-  "durationSec": 87,
-  "totalActive": 261,
-  "newFull": 38,
-  "newTotal": 261
+  "durationSec": 107,
+  "totalActive": 480,
+  "newFull": 3,
+  "newTotal": 219
 }
