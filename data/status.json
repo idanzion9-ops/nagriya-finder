@@ -1,1 +1,87 @@
-{"lastRun":null,"sources":{}}
+{
+  "lastRun": "2026-12-01T14:21:27.478Z",
+  "sources": {
+    "yad2": {
+      "name": "יד2",
+      "enabled": true,
+      "count": 260,
+      "urls": [
+        {
+          "url": "https://www.yad2.co.il/realestate/commercial/center-and-sharon",
+          "count": 260,
+          "error": null,
+          "blocked": false
+        },
+        {
+          "url": "https://www.yad2.co.il/realestate/commercial/center-and-sharon?page=2",
+          "count": 0,
+          "error": "האתר חסם את הסורק (בדיקת רובוט)",
+          "blocked": true
+        },
+        {
+          "url": "https://www.yad2.co.il/realestate/commercial/tel-aviv-area",
+          "count": 0,
+          "error": "האתר חסם את הסורק (בדיקת רובוט)",
+          "blocked": true
+        }
+      ],
+      "blocked": true,
+      "error": "האתר חסם את הסורק (בדיקת רובוט)",
+      "zeroStreak": 0
+    },
+    "madlan": {
+      "name": "מדלן",
+      "enabled": true,
+      "count": 0,
+      "urls": [
+        {
+          "url": "https://www.madlan.co.il/commercial/storerooms-for-rent/ישראל",
+          "count": 0,
+          "error": "HTTP 403",
+          "blocked": false
+        }
+      ],
+      "blocked": false,
+      "error": "HTTP 403",
+      "zeroStreak": 1
+    },
+    "komo": {
+      "name": "קומו",
+      "enabled": true,
+      "count": 1,
+      "urls": [
+        {
+          "url": "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22",
+          "count": 1,
+          "error": null,
+          "blocked": false
+        },
+        {
+          "url": "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=28",
+          "count": 1,
+          "error": null,
+          "blocked": false
+        }
+      ],
+      "blocked": false,
+      "error": null,
+      "zeroStreak": 0
+    },
+    "winwin": {
+      "name": "WinWin",
+      "enabled": false,
+      "count": 0,
+      "note": "אין כתובות חיפוש"
+    },
+    "homeless": {
+      "name": "הומלס",
+      "enabled": false,
+      "count": 0,
+      "note": "אין כתובות חיפוש"
+    }
+  },
+  "durationSec": 87,
+  "totalActive": 261,
+  "newFull": 38,
+  "newTotal": 261
+}
