@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-04T23:21:25.000Z",
+  "lastRun": "2026-12-05T13:30:16.128Z",
   "sources": {
     "yad2": {
       "name": "יד2",
@@ -37,7 +37,7 @@
       ],
       "blocked": false,
       "error": "HTTP 403",
-      "zeroStreak": 8
+      "zeroStreak": 9
     },
     "komo": {
       "name": "קומו",
@@ -74,8 +74,8 @@
       "note": "אין כתובות חיפוש"
     }
   },
-  "durationSec": 69,
-  "totalActive": 379,
+  "durationSec": 66,
+  "totalActive": 403,
   "newFull": 0,
   "newTotal": 26
 }
