@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T10:15:26.521Z",
+  "lastRun": "2026-12-20T20:11:32.044Z",
   "sources": {
     "yad2": {
       "name": "יד2",
@@ -37,29 +37,29 @@
       ],
       "blocked": false,
       "error": "HTTP 403",
-      "zeroStreak": 31
+      "zeroStreak": 32
     },
     "komo": {
       "name": "קומו",
       "enabled": true,
-      "count": 1,
+      "count": 0,
       "urls": [
         {
           "url": "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22",
-          "count": 1,
-          "error": null,
+          "count": 0,
+          "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22\", waiting until \"domcontentloaded\"\n",
           "blocked": false
         },
         {
           "url": "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=28",
-          "count": 1,
-          "error": null,
+          "count": 0,
+          "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=28\", waiting until \"domcontentloaded\"\n",
           "blocked": false
         }
       ],
       "blocked": false,
-      "error": null,
-      "zeroStreak": 0
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22\", waiting until \"domcontentloaded\"\n",
+      "zeroStreak": 1
     },
     "winwin": {
       "name": "WinWin",
@@ -74,8 +74,8 @@
       "note": "אין כתובות חיפוש"
     }
   },
-  "durationSec": 70,
-  "totalActive": 427,
+  "durationSec": 160,
+  "totalActive": 388,
   "newFull": 0,
-  "newTotal": 6
+  "newTotal": 8
 }
