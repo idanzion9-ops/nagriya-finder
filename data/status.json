@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-20T20:11:32.044Z",
+  "lastRun": "2026-12-21T12:00:07.200Z",
   "sources": {
     "yad2": {
       "name": "יד2",
       "enabled": true,
-      "count": 224,
+      "count": 226,
       "urls": [
         {
           "url": "https://www.yad2.co.il/realestate/commercial/south",
-          "count": 224,
+          "count": 226,
           "error": null,
           "blocked": false
         },
@@ -37,29 +37,29 @@
       ],
       "blocked": false,
       "error": "HTTP 403",
-      "zeroStreak": 32
+      "zeroStreak": 33
     },
     "komo": {
       "name": "קומו",
       "enabled": true,
-      "count": 0,
+      "count": 1,
       "urls": [
         {
           "url": "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22",
-          "count": 0,
-          "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22\", waiting until \"domcontentloaded\"\n",
+          "count": 1,
+          "error": null,
           "blocked": false
         },
         {
           "url": "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=28",
-          "count": 0,
-          "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=28\", waiting until \"domcontentloaded\"\n",
+          "count": 1,
+          "error": null,
           "blocked": false
         }
       ],
       "blocked": false,
-      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22\", waiting until \"domcontentloaded\"\n",
-      "zeroStreak": 1
+      "error": null,
+      "zeroStreak": 0
     },
     "winwin": {
       "name": "WinWin",
@@ -74,8 +74,8 @@
       "note": "אין כתובות חיפוש"
     }
   },
-  "durationSec": 160,
-  "totalActive": 388,
+  "durationSec": 71,
+  "totalActive": 377,
   "newFull": 0,
-  "newTotal": 8
+  "newTotal": 6
 }
