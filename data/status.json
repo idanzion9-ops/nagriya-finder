@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-25T21:23:08.577Z",
+  "lastRun": "2026-12-26T11:06:36.563Z",
   "sources": {
     "yad2": {
       "name": "יד2",
       "enabled": true,
-      "count": 268,
+      "count": 271,
       "urls": [
         {
           "url": "https://www.yad2.co.il/realestate/commercial/south",
-          "count": 219,
+          "count": 220,
           "error": null,
           "blocked": false
         },
@@ -20,7 +20,7 @@
         },
         {
           "url": "https://www.yad2.co.il/realestate/commercial/south?page=3",
-          "count": 214,
+          "count": 217,
           "error": null,
           "blocked": false
         }
@@ -43,7 +43,7 @@
       ],
       "blocked": false,
       "error": "HTTP 403",
-      "zeroStreak": 42
+      "zeroStreak": 43
     },
     "komo": {
       "name": "קומו",
@@ -52,8 +52,8 @@
       "urls": [
         {
           "url": "https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22",
-          "count": 1,
-          "error": null,
+          "count": 0,
+          "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22\", waiting until \"domcontentloaded\"\n",
           "blocked": false
         },
         {
@@ -64,7 +64,7 @@
         }
       ],
       "blocked": false,
-      "error": null,
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.komo.co.il/code/nadlan/apartments-for-rent.asp?nehes=22\", waiting until \"domcontentloaded\"\n",
       "zeroStreak": 0
     },
     "winwin": {
@@ -80,8 +80,8 @@
       "note": "אין כתובות חיפוש"
     }
   },
-  "durationSec": 88,
-  "totalActive": 458,
+  "durationSec": 138,
+  "totalActive": 547,
   "newFull": 0,
-  "newTotal": 20
+  "newTotal": 17
 }
