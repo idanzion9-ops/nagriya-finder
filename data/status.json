@@ -1,20 +1,20 @@
 {
-  "lastRun": "2026-12-29T22:16:21.223Z",
+  "lastRun": "2026-12-30T12:00:04.361Z",
   "sources": {
     "yad2": {
       "name": "יד2",
       "enabled": true,
-      "count": 273,
+      "count": 266,
       "urls": [
         {
           "url": "https://www.yad2.co.il/realestate/commercial/south",
-          "count": 221,
+          "count": 220,
           "error": null,
           "blocked": false
         },
         {
           "url": "https://www.yad2.co.il/realestate/commercial/south?page=2",
-          "count": 221,
+          "count": 220,
           "error": null,
           "blocked": false
         },
@@ -43,7 +43,7 @@
       ],
       "blocked": false,
       "error": "HTTP 403",
-      "zeroStreak": 50
+      "zeroStreak": 51
     },
     "komo": {
       "name": "קומו",
@@ -81,7 +81,7 @@
     }
   },
   "durationSec": 89,
-  "totalActive": 490,
+  "totalActive": 537,
   "newFull": 0,
-  "newTotal": 19
+  "newTotal": 25
 }
